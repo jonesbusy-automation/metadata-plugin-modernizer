@@ -22,24 +22,8 @@
   "changedFiles": 15,
   "key": "2026-01-19T08-05-26.json",
   "path": "metadata-plugin-modernizer/saml/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "dependency-review": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "7875d61cd9f511326f65d97054267ee1b15bbb81"
+  "defaultBranchLatestCommitSha": "b101aa5585c7574418e7c3dd9a392e26d0099774"
 }
